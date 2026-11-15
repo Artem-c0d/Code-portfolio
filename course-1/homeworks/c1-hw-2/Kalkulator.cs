@@ -1,0 +1,12 @@
+﻿Console.WriteLine("Введите число");
+int num = int.Parse(Console.ReadLine());
+Console.WriteLine("Введите число");
+int num1 = int.Parse(Console.ReadLine());
+int num2 = (num + num1);
+int num3 = (num - num1);
+int num4 = (num * num1);
+int num5 = (num / num1);
+Console.WriteLine("суммма: " +  num2);
+Console.WriteLine("разность: " + num3);
+Console.WriteLine("произведение: " + num4);
+Console.WriteLine("частное: " + num5);
